@@ -5,4 +5,28 @@
 * Outside of Eclipse, navigate to the directory in your answer to (b). (Hint: Right-click project->Show In->System Explorer.) 
 * How many compiled source classes are there? I see just 1 class file that was compiled. I think that's what I expected.
 * How many compiled test classes? Is this what you expected? I don't see any compiled test classes. I know i have a test file though.
+<br>
+* Output 
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] [1m------------------------< [0;36medu.studio:maven-lab[0;1m >------------------------[m
+[INFO] [1mBuilding maven-lab 0.0.1-SNAPSHOT[m
+[INFO]   from pom.xml
+[INFO] [1m--------------------------------[ jar ]---------------------------------[m
+[INFO] 
+[INFO] [1m--- [0;32mclean:3.2.0:clean[m [1m(default-clean)[m @ [36mmaven-lab[0;1m ---[m
+[INFO] Deleting /Users/calebmagoola/Documents/GitHub/maven-lab-8545-s26-CalebMagoola/target
+[INFO] 
+[INFO] [1m--- [0;32mresources:3.3.1:resources[m [1m(default-resources)[m @ [36mmaven-lab[0;1m ---[m
+[INFO] skip non existing resourceDirectory /Users/calebmagoola/Documents/GitHub/maven-lab-8545-s26-CalebMagoola/src/main/resources
+[INFO] 
+[INFO] [1m--- [0;32mcompiler:3.13.0:compile[m [1m(default-compile)[m @ [36mmaven-lab[0;1m ---[m
+[INFO] Recompiling the module because of [1mchanged source code[m.
+[INFO] Compiling 1 source file with javac [debug target 25] to target/classes
+[INFO] [1m------------------------------------------------------------------------[m
+[INFO] [1;32mBUILD SUCCESS[m
+[INFO] [1m------------------------------------------------------------------------[m
+[INFO] Total time:  0.489 s
+[INFO] Finished at: 2026-03-24T19:24:24-04:00
+[INFO] [1m------------------------------------------------------------------------[m
 
