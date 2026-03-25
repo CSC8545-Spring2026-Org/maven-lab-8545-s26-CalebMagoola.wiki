@@ -39,4 +39,9 @@
 * Was anything new compiled this time? What was it and where is it located?: The tests file was compiled (SampleTest.class) Located underneath target/test classes/edu/studio/sample/
 * Did your tests pass?: Yes they passed
 * How many tests were run? Name the test(s): Only one test ran ("Running edu.studio.sample.SampleTest")
-* Search the Console output for the word “plugin”. List all plugins found in the output in your Lab Report: resources (2x), compiler (2x), surefire
+* Search the Console output for the word “plugin”. List all plugins found in the output in your Lab Report: resources:3.3.1, compiler:3.13.0, surefire:3.5.5
+
+### Step 6
+* a. What is the final output of the package phase?: 
+* b. What new plugin was invoked to produce the final output?
+* c. Navigate to the ‘target’ directory outside of Eclipse. Expand maven-lab-0.0.1-SNAPSHOT-jar-with-dependencies.jar (you can use a tool like 7zip to open an archive) and describe its contents in your Lab Report. Is it what you expected?
