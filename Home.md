@@ -35,3 +35,8 @@
 ### Step 4
 * Now that I cleaned, the compiled file is gone!
 
+### Step 5
+* Was anything new compiled this time? What was it and where is it located?: The tests file was compiled (SampleTest.class) Located underneath target/test classes/edu/studio/sample/
+* Did your tests pass?: Yes they passed
+* How many tests were run? Name the test(s): Only one test ran ("Running edu.studio.sample.SampleTest")
+* Search the Console output for the word “plugin”. List all plugins found in the output in your Lab Report: resources (2x), compiler (2x), surefire
