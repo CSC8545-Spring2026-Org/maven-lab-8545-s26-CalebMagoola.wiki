@@ -1,5 +1,7 @@
 # Maven Lab Wiki <br>
 ## Part 2
+
+### Step 3
 * Was your build successful?: Yes my build was successful!
 * Where is the compiled code (i.e., where are the *.class files), according to the output?: target/classes
 * Outside of Eclipse, navigate to the directory in your answer to (b). (Hint: Right-click project->Show In->System Explorer.) 
@@ -29,4 +31,7 @@
 [INFO] Total time:  0.489 s<br>
 [INFO] Finished at: 2026-03-24T19:24:24-04:00<br>
 [INFO] [1m------------------------------------------------------------------------[m<br>
+
+### Step 4
+* Now that I cleaned, the compiled file is gone!
 
