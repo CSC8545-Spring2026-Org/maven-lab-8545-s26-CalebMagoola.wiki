@@ -17,3 +17,6 @@
 * Package = Build Success but I'm starting to see a whole host of warnings
 * Verify = Build Success and seemed almost faster than the package step somehow (I probably should have been tracking times)
 * Install = Build Success in 16.428 seconds
+
+## What I learned
+* I learned about how to incorporate clean code practices such as checkstyle into a build to verify that it is constructed in a manner that is maintainable and well written. I learned how to track issues if needed, and reference built in documentation reports to more clearly understand the nature of the project.
