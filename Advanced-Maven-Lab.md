@@ -8,7 +8,8 @@
 
 ## Part 2
 * In the reporting section at the bottom of the pom you can find the customized outputs. There were 4 plugins there.
-* 
+* After running site:site and opening index.html, I could see a maven snapshot site with documentation about it such as a dependencies section, about, plugins, and a summary. There is also a maven coordinates page and a plugin management page which I'm not sure what either do. If i had to guess the coordinates is almost like a reference to external resources, and the plugin management I suppose helps you manage/track the versions of plugins.
+* The project reports section has 4 tabs: checkstyle, surefire, source xref, and test source xref. The source xref and test source xref reports actually open 2 webpages that let you see the code for the app and the tests. The checkstyle and surefire reports are more standardize reports, showing a count of files, warnings, errors, and broken rules in the checkstyle, and more test specific metrics like the package list or list of test cases in the surfire report. 
 
 ## Part 3
 * 
