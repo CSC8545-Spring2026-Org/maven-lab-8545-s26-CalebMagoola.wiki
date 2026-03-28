@@ -1,6 +1,9 @@
 # Maven Lab Wiki <br>
-## Part 2
+## Part 1
+### Step 15
+* Identify the key sections of the pom.xml: The key sections of the pom.xml appear to be properties, dependencies, and build along with the project header.
 
+## Part 2
 ### Step 3
 * Was your build successful?: Yes my build was successful!
 * Where is the compiled code (i.e., where are the *.class files), according to the output?: target/classes
