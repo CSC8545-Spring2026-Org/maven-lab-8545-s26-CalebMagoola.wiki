@@ -1,5 +1,7 @@
 # Maven Lab Wiki <br>
 ## Part 1
+### Step 14
+* Expand the project to view the directory structure and files within: We can clearly see the conventional maven project structure with the src file > main > java > edu > studio > sample > ConsoleApp.java. Similarly the test directory follows the same structure making it predicatable and easy to locate/organize as you work with multiple maven projects. I do find it interesting that there is an src folder as well as an src/main/java folder and I wonder why that is.
 ### Step 15
 * Identify the key sections of the pom.xml: The key sections of the pom.xml appear to be properties, dependencies, and build along with the project header.
 
