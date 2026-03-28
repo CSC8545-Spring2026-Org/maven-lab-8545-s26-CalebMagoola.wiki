@@ -6,6 +6,25 @@
 * Identify the key sections of the pom.xml: The key sections of the pom.xml appear to be properties, dependencies, and build along with the project header.
 
 ## Part 2
+### Step 2
+* Results of Maven Clean: From the maven clean we reset our target directory so now it's empty. It also gave the following output.
+<br>
+[INFO] Scanning for projects...<br>
+[INFO] <br>
+[INFO] [1m------------------------< [0;36medu.studio:maven-lab[0;1m >------------------------[m<br>
+[INFO] [1mBuilding maven-lab 0.0.1-SNAPSHOT[m<br>
+[INFO]   from pom.xml<br>
+[INFO] [1m--------------------------------[ jar ]---------------------------------[m<br>
+[INFO] <br>
+[INFO] [1m--- [0;32mclean:3.2.0:clean[m [1m(default-clean)[m @ [36mmaven-lab[0;1m ---[m<br>
+[INFO] Deleting /Users/calebmagoola/Documents/GitHub/maven-lab-8545-s26-CalebMagoola/target<br>
+[INFO] [1m------------------------------------------------------------------------[m<br>
+[INFO] [1;32mBUILD SUCCESS[m<br>
+[INFO] [1m------------------------------------------------------------------------[m<br>
+[INFO] Total time:  0.138 s<br>
+[INFO] Finished at: 2026-03-28T16:43:38-04:00<br>
+[INFO] [1m------------------------------------------------------------------------[m<br>
+
 ### Step 3
 * Was your build successful?: Yes my build was successful!
 * Where is the compiled code (i.e., where are the *.class files), according to the output?: target/classes
