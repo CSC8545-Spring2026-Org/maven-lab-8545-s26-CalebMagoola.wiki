@@ -66,6 +66,6 @@
 * Search the Console output for the word “plugin”. List all plugins found in the output in your Lab Report: resources:3.3.1, compiler:3.13.0, surefire:3.5.5
 
 ### Step 6
-* a. What is the final output of the package phase?: 
-* b. What new plugin was invoked to produce the final output?
-* c. Navigate to the ‘target’ directory outside of Eclipse. Expand maven-lab-0.0.1-SNAPSHOT-jar-with-dependencies.jar (you can use a tool like 7zip to open an archive) and describe its contents in your Lab Report. Is it what you expected?
+* a. What is the final output of the package phase?: It was a successful build but it first cleaned then ran tests. I think it built a jar at the very end.
+* b. What new plugin was invoked to produce the final output?: assembly:3.8.0
+* c. Navigate to the ‘target’ directory outside of Eclipse. Expand maven-lab-0.0.1-SNAPSHOT-jar-with-dependencies.jar (you can use a tool like 7zip to open an archive) and describe its contents in your Lab Report. Is it what you expected: It was kind of what I expected, as I can see no test code made it into the jar and I would presume the meta-inf folder holds the meta data and the dependencies. I think the structure is a bit more shallow than I expected though.
