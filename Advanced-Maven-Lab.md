@@ -12,4 +12,8 @@
 * The project reports section has 4 tabs: checkstyle, surefire, source xref, and test source xref. The source xref and test source xref reports actually open 2 webpages that let you see the code for the app and the tests. The checkstyle and surefire reports are more standardize reports, showing a count of files, warnings, errors, and broken rules in the checkstyle, and more test specific metrics like the package list or list of test cases in the surfire report. 
 
 ## Part 3
-* 
+* Clean = Build Success
+* Compile = Build Success
+* Package = Build Success but I'm starting to see a whole host of warnings
+* Verify = Build Success and seemed almost faster than the package step somehow (I probably should have been tracking times)
+* Install = Build Success in 16.428 seconds
