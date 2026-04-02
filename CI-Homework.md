@@ -8,6 +8,6 @@
 
 ## Step 6: Setting Up a Status Badge for Workflow
 * I added the status badge to the ReadMe as well as below here!
-* It was remarkably simple to imbed into the readme
+* It was remarkably simple to imbed into the readme <br>
 [![Java CI with Maven](https://github.com/CSC8545-Spring2026-Org/maven-lab-8545-s26-CalebMagoola/actions/workflows/maven.yml/badge.svg)](https://github.com/CSC8545-Spring2026-Org/maven-lab-8545-s26-CalebMagoola/actions/workflows/maven.yml)
 
