@@ -2,3 +2,6 @@
 <img width="2778" height="1484" alt="image" src="https://github.com/user-attachments/assets/b782ee3e-40da-49cb-8dd1-f2dbb772ef19" />
 
 * Step 5: Verify scheduled Build is working
+<img width="2060" height="1416" alt="image" src="https://github.com/user-attachments/assets/b5871f45-ddf5-4fb2-82d0-8b979fe12f20" />
+<img width="2148" height="1310" alt="image" src="https://github.com/user-attachments/assets/73d6f73d-0979-482e-85e0-31d4c786554d" />
+
